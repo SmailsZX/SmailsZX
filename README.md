@@ -4,7 +4,7 @@
 
 ### 🐍 Python Backend / AI Developer
 
-**Irkutsk (UTC+8)** · **Junior+** · **Open to remote and hybrid**
+
 
 [![Telegram](https://img.shields.io/badge/Telegram-@BalumbaZX-26A5E4?logo=telegram&logoColor=white)](https://t.me/BalumbaZX)
 [![Email](https://img.shields.io/badge/Email-amak04@yandex.ru-EA4335?logo=gmail&logoColor=white)](mailto:amak04@yandex.ru)
